@@ -1,1 +1,63 @@
-Welcome to the vessel wiki!
+# Vessel Wiki
+
+Welcome to the Vessel documentation! Vessel is a modern, feature-rich web interface for [Ollama](https://ollama.com).
+
+## Quick Links
+
+| Section | Description |
+|---------|-------------|
+| [[Getting Started]] | Installation, configuration, and your first chat |
+| [[Custom Tools]] | Create JavaScript, Python, or HTTP tools for your models |
+| [[System Prompts]] | Manage prompts with model-specific defaults |
+| [[Custom Models]] | Create Ollama models with embedded system prompts |
+| [[Built-in Tools]] | Reference for web search, calculator, and more |
+| [[API Reference]] | Backend endpoints and Ollama proxy |
+| [[Development]] | Contributing, architecture, and testing |
+| [[Troubleshooting]] | Common issues and solutions |
+
+## What is Vessel?
+
+Vessel is a **local-first, focused UI for Ollama**. It prioritizes:
+
+- Clean, distraction-free interface
+- Minimal configuration
+- Fast, responsive experience
+- Privacy (everything runs locally)
+
+## Key Features
+
+### Chat
+- Real-time streaming responses
+- Message editing with branch navigation
+- Markdown rendering with syntax highlighting
+- Dark/Light themes
+
+### Tools
+- 5 built-in tools (web search, calculator, URL fetching, etc.)
+- Create custom tools in JavaScript, Python, or HTTP
+- Test tools before saving
+
+### Models
+- Browse and pull models from ollama.com
+- Create custom models with embedded prompts
+- Track model updates
+
+### Prompts
+- Save and organize system prompts
+- Assign default prompts to specific models
+- Capability-based auto-selection (vision, code, tools, thinking)
+
+## Requirements
+
+- [Ollama](https://ollama.com/download) installed and running
+- [Docker](https://docs.docker.com/get-docker/) and Docker Compose
+- A modern web browser
+
+## Getting Help
+
+- **Issues**: [GitHub Issues](https://github.com/VikingOwl91/vessel/issues)
+- **Source**: [GitHub Repository](https://github.com/VikingOwl91/vessel)
+
+---
+
+*Vessel is open source under the GPL-3.0 license.*
