@@ -7,6 +7,9 @@ Welcome to the Vessel documentation! Vessel is a modern, feature-rich web interf
 | Section | Description |
 |---------|-------------|
 | [[Getting Started]] | Installation, configuration, and your first chat |
+| [[Projects]] | Organize conversations, documents, and links |
+| [[Knowledge Base]] | Upload documents for RAG (semantic retrieval) |
+| [[Search]] | Semantic, title, and message search |
 | [[Custom Tools]] | Create JavaScript, Python, or HTTP tools for your models |
 | [[System Prompts]] | Manage prompts with model-specific defaults |
 | [[Custom Models]] | Create Ollama models with embedded system prompts |
@@ -27,10 +30,23 @@ Vessel is a **local-first, focused UI for Ollama**. It prioritizes:
 ## Key Features
 
 ### Chat
-- Real-time streaming responses
-- Message editing with branch navigation
+- Real-time streaming responses with token metrics
+- Message branching — edit any message to create alternative paths
+- Thinking mode — native support for reasoning models
 - Markdown rendering with syntax highlighting
 - Dark/Light themes
+
+### Projects & Organization
+- Projects — group related conversations together
+- Pin and archive conversations
+- Smart title generation
+- Global search — semantic, title, and content search
+
+### Knowledge Base (RAG)
+- Upload documents to build a knowledge base
+- Semantic search using embeddings
+- Project-specific or global knowledge bases
+- Automatic context injection
 
 ### Tools
 - 5 built-in tools (web search, calculator, URL fetching, etc.)
@@ -40,7 +56,8 @@ Vessel is a **local-first, focused UI for Ollama**. It prioritizes:
 ### Models
 - Browse and pull models from ollama.com
 - Create custom models with embedded prompts
-- Track model updates
+- Per-model parameters — temperature, context size, top_k/top_p
+- Track model updates and capability detection
 
 ### Prompts
 - Save and organize system prompts

@@ -98,19 +98,23 @@ http://localhost:7842
 ### Header
 - **Model Selector** - Switch between installed models
 - **New Chat** - Start a fresh conversation
+- **Search** - Search across all conversations
 - **Theme Toggle** - Switch between dark and light modes
 
 ### Sidebar
-- **Chat History** - Access previous conversations
+- **Chat History** - Access previous conversations (grouped by date)
+- **Projects** - Organize conversations into project folders
 - **Models** - Browse, pull, and manage models
 - **Tools** - Configure built-in and custom tools
 - **Prompts** - Manage system prompt library
-- **Settings** - Configure preferences
+- **Knowledge** - Upload documents for RAG
+- **Settings** - Configure preferences (unified settings hub)
 
 ### Chat Area
 - **Messages** - Your conversation with the model
 - **Input** - Type your messages here
 - **System Prompt** - Optional prompt selector above input
+- **Attachments** - Add images or files to your message
 
 ## Configuration
 
@@ -164,6 +168,9 @@ docker compose down -v
 
 ## Next Steps
 
+- [[Projects]] - Organize conversations into projects
+- [[Knowledge Base]] - Upload documents for RAG
+- [[Search]] - Find conversations by content
 - [[Custom Tools]] - Extend model capabilities with custom tools
 - [[System Prompts]] - Set up prompts for different use cases
 - [[Custom Models]] - Create specialized model variants
