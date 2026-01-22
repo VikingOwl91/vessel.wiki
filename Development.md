@@ -307,13 +307,44 @@ Recommended extensions:
 }
 ```
 
+## Branching Strategy
+
+```
+main          (protected - releases only)
+  └── dev     (default development branch)
+       └── feature/your-feature
+       └── fix/bug-description
+```
+
+**Branch Rules:**
+- `main` - Production releases only. Protected, requires PR from `dev`
+- `dev` - Active development. All feature branches merge here first
+- `feature/*` - New features, branch from `dev`
+- `fix/*` - Bug fixes, branch from `dev`
+
 ## Contributing
 
-1. **Fork** the repository
-2. **Create a branch** (`git checkout -b feature/my-feature`)
+1. **Clone** and switch to dev:
+   ```bash
+   git clone https://github.com/VikingOwl91/vessel.git
+   cd vessel
+   git checkout dev
+   ```
+
+2. **Create a feature branch** from `dev`:
+   ```bash
+   git checkout -b feature/my-feature
+   ```
+
 3. **Make changes** with clear, focused commits
+
 4. **Test** your changes
-5. **Submit a PR** with description of changes
+
+5. **Push** and create a PR targeting `dev`:
+   ```bash
+   git push -u origin feature/my-feature
+   # Then create PR to dev branch
+   ```
 
 ### Commit Messages
 
@@ -328,10 +359,19 @@ Follow conventional commits:
 ### PR Guidelines
 
 - Keep PRs focused and small
+- Target the `dev` branch (not `main`)
 - Include description of changes
 - Reference any related issues
 - Ensure tests pass
 - Update documentation if needed
+
+### Release Workflow
+
+Releases are created by merging `dev` into `main`:
+1. Create PR from `dev` to `main`
+2. Review and merge
+3. Tag the release on `main`: `git tag -a vX.Y.Z -m "Release vX.Y.Z"`
+4. Push tags: `git push origin vX.Y.Z`
 
 ## Debugging
 
