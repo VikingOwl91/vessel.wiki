@@ -7,6 +7,7 @@ Welcome to the Vessel documentation! Vessel is a modern, feature-rich web interf
 | Section | Description |
 |---------|-------------|
 | [[Getting Started]] | Installation, configuration, and your first chat |
+| [[Configuration]] | Environment variables and deployment options |
 | [[Projects]] | Organize conversations, documents, and links |
 | [[Knowledge Base]] | Upload documents for RAG (semantic retrieval) |
 | [[Search]] | Semantic, title, and message search |
