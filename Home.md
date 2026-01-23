@@ -1,12 +1,13 @@
 # Vessel Wiki
 
-Welcome to the Vessel documentation! Vessel is a modern, feature-rich web interface for [Ollama](https://ollama.com).
+Welcome to the Vessel documentation! Vessel is a modern, feature-rich web interface for local LLMs. It supports multiple backends including [Ollama](https://ollama.com), [llama.cpp](https://github.com/ggerganov/llama.cpp), and [LM Studio](https://lmstudio.ai).
 
 ## Quick Links
 
 | Section | Description |
 |---------|-------------|
 | [[Getting Started]] | Installation, configuration, and your first chat |
+| [[LLM Backends]] | Configure Ollama, llama.cpp, or LM Studio |
 | [[Configuration]] | Environment variables and deployment options |
 | [[Projects]] | Organize conversations, documents, and links |
 | [[Knowledge Base]] | Upload documents for RAG (semantic retrieval) |
@@ -21,7 +22,7 @@ Welcome to the Vessel documentation! Vessel is a modern, feature-rich web interf
 
 ## What is Vessel?
 
-Vessel is a **local-first, focused UI for Ollama**. It prioritizes:
+Vessel is a **local-first UI for local LLMs**. It supports multiple backends (Ollama, llama.cpp, LM Studio) and prioritizes:
 
 - Clean, distraction-free interface
 - Minimal configuration
@@ -54,8 +55,15 @@ Vessel is a **local-first, focused UI for Ollama**. It prioritizes:
 - Create custom tools in JavaScript, Python, or HTTP
 - Test tools before saving
 
+### LLM Backends
+- **Ollama** — Full model management (pull, delete, create custom)
+- **llama.cpp** — High-performance inference with GGUF models
+- **LM Studio** — Desktop app integration
+- Switch backends without restart
+- Auto-detection of available backends
+
 ### Models
-- Browse and pull models from ollama.com
+- Browse and pull models from ollama.com (Ollama backend)
 - Create custom models with embedded prompts
 - Per-model parameters — temperature, context size, top_k/top_p
 - Track model updates and capability detection

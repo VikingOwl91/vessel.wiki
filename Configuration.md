@@ -21,6 +21,8 @@ Edit `.env` as needed, then restart Vessel.
 | `PORT` | `8080` | HTTP server port |
 | `DB_PATH` | `./data/vessel.db` | SQLite database file path |
 | `OLLAMA_URL` | `http://localhost:11434` | Ollama API endpoint |
+| `LLAMACPP_URL` | `http://localhost:8081` | llama.cpp server endpoint |
+| `LMSTUDIO_URL` | `http://localhost:1234` | LM Studio server endpoint |
 | `GITHUB_REPO` | `VikingOwl91/vessel` | GitHub repo for version checking |
 
 ### Frontend (SvelteKit)
@@ -39,7 +41,8 @@ Edit `.env` as needed, then restart Vessel.
 | Backend | 8080 | Go server default |
 | Backend (recommended) | 9090 | Used by justfile and Docker |
 | Ollama | 11434 | Standard Ollama port |
-| llama.cpp | 8081 | When using llama-server |
+| llama.cpp | 8081 | llama-server OpenAI-compatible API |
+| LM Studio | 1234 | LM Studio local server |
 
 > **Note:** The frontend's Vite proxy expects the backend on port 9090. When running the backend manually, either use `PORT=9090` or set `BACKEND_URL=http://localhost:8080` for the frontend.
 
@@ -69,6 +72,21 @@ OLLAMA_API_URL=http://localhost:11434
 OLLAMA_URL=http://192.168.1.100:11434
 OLLAMA_API_URL=http://192.168.1.100:11434
 ```
+
+### Alternative Backends (llama.cpp / LM Studio)
+
+```env
+# llama.cpp on custom port
+LLAMACPP_URL=http://localhost:8082
+
+# LM Studio on default port
+LMSTUDIO_URL=http://localhost:1234
+
+# Remote llama.cpp server
+LLAMACPP_URL=http://192.168.1.100:8081
+```
+
+> **Note:** See [[LLM Backends]] for complete setup instructions for each backend.
 
 ### Docker Compose
 
@@ -131,5 +149,6 @@ DEV_PORT=3000
 ## See Also
 
 - [[Getting Started]] — Installation and first run
+- [[LLM Backends]] — Configure Ollama, llama.cpp, or LM Studio
 - [[Development]] — Contributing and local setup
 - [[Troubleshooting]] — Common issues

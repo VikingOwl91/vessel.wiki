@@ -1,14 +1,19 @@
 # Getting Started
 
-This guide will help you install Vessel and start chatting with your local Ollama models.
+This guide will help you install Vessel and start chatting with local LLMs. Vessel supports multiple backends: **Ollama** (recommended), **llama.cpp**, and **LM Studio**.
 
 ## Prerequisites
 
 Before installing Vessel, ensure you have:
 
-1. **Ollama** - [Download here](https://ollama.com/download)
+1. **An LLM Backend** (choose one):
+   - **Ollama** (recommended) - [Download here](https://ollama.com/download)
+   - **llama.cpp** - [GitHub](https://github.com/ggerganov/llama.cpp)
+   - **LM Studio** - [Download here](https://lmstudio.ai/)
 2. **Docker** and **Docker Compose** - [Get Docker](https://docs.docker.com/get-docker/)
-3. At least one Ollama model pulled (e.g., `ollama pull llama3.2`)
+3. At least one model available in your chosen backend
+
+> **Note:** This guide focuses on Ollama setup. For llama.cpp or LM Studio, see [[LLM Backends]].
 
 ## Configuring Ollama
 
@@ -168,6 +173,7 @@ docker compose down -v
 
 ## Next Steps
 
+- [[LLM Backends]] - Configure llama.cpp or LM Studio as alternatives
 - [[Projects]] - Organize conversations into projects
 - [[Knowledge Base]] - Upload documents for RAG
 - [[Search]] - Find conversations by content
