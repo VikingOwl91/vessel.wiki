@@ -51,14 +51,16 @@ llama.cpp provides a lightweight, high-performance inference server with an Open
 
 ```bash
 # Basic usage
-llama-server -m model.gguf --port 8081
+llama-server -m model.gguf --host 0.0.0.0 --port 8081
 
-# With GPU acceleration (CUDA)
-llama-server -m model.gguf --port 8081 -ngl 99
+# With GPU acceleration
+llama-server -m model.gguf --host 0.0.0.0 --port 8081 -ngl 99
 
-# With Vulkan (AMD/Intel)
-llama-server -m model.gguf --port 8081 -ngl 99
+# With vision model (requires mmproj file)
+llama-server -m model.gguf --mmproj mmproj.gguf --host 0.0.0.0 --port 8081 -ngl 99
 ```
+
+> **Important:** Use `--host 0.0.0.0` to allow connections from Docker containers. Without it, llama-server only listens on `127.0.0.1` and won't be reachable from Vessel running in Docker.
 
 ### Using the Justfile
 
@@ -175,6 +177,7 @@ The unified backend API is available at `/api/v1/ai/*`:
 
 1. Confirm llama-server is running: `curl http://localhost:8081/v1/models`
 2. Check the port matches `LLAMACPP_URL`
+3. **If using Docker**: Ensure llama-server was started with `--host 0.0.0.0` (not just `127.0.0.1`)
 
 ### Model not showing for llama.cpp
 
