@@ -95,7 +95,10 @@ LM Studio is a desktop application with a built-in model library and local serve
 
 1. Download LM Studio from [lmstudio.ai](https://lmstudio.ai/)
 2. Download models through the LM Studio interface
-3. Start the local server from LM Studio (default port: 1234)
+3. Go to **Developer** tab → Start the server
+4. In **Server Settings**, enable **"Serve on Local Network"**
+
+> **Important:** Enable "Serve on Local Network" to allow connections from Docker containers. Without it, the server only listens on `127.0.0.1`.
 
 ### Limitations
 
@@ -178,6 +181,11 @@ The unified backend API is available at `/api/v1/ai/*`:
 1. Confirm llama-server is running: `curl http://localhost:8081/v1/models`
 2. Check the port matches `LLAMACPP_URL`
 3. **If using Docker**: Ensure llama-server was started with `--host 0.0.0.0` (not just `127.0.0.1`)
+
+### LM Studio not detected
+
+1. Confirm the server is running (Developer tab → Status: Running)
+2. **If using Docker**: Enable **"Serve on Local Network"** in Server Settings
 
 ### Model not showing for llama.cpp
 
